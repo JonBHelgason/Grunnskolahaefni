@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+  <rect width="180" height="180" rx="38" fill="#3B7A57" />
+  <circle cx="90" cy="90" r="66" fill="#FAF6EE" />
+  <path d="M36 112 C60 82, 120 82, 144 112 C130 140, 50 140, 36 112 Z" fill="#8CC58B" />
+  <circle cx="126" cy="56" r="16" fill="#E8A838" />
+  <text x="90" y="102" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="52" fill="#2C2A29">Á</text>
+</svg>
